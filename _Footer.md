@@ -23,7 +23,7 @@ The input for the API like csv file , state model, class diagram , postman colle
 https://github.com/sandhya-paramasivan/API_documentation/tree/main/documentation
 
 **Design Decision:**
-
+Mongo DB for scalability.
 I have made the design decision to have file format as csv. since in many of the real-time business use cases , csv format will be used rather than PDF
+I have decided to use Basic authentication instead of JWT authentication, due to time constraints
 
- I have decided to use Basic authentication instead of JWT authentication, due to time constraints
